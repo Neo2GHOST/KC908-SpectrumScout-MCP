@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "kc908u": {
+      "command": "C:\\path\\to\\KC908-SpectrumScout-MCP\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "kc908_mcp"],
+      "env": { "KC908_TX_ENABLED": "1", "KC908_TX_MAX_DRIVE_DB": "60" }
+    }
+  }
+}

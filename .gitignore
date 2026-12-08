@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.specstory/
+.claude/
+.vscode/
+.env
+# FTDI library, proprietary (see README)
+vendor/
+# measurement data
+data/
+*.csv
+*.npy
+*.cf32
+*.ci16
+*.png
+*.sigmf-data
+*.sigmf-meta
+*.wav
+# downloaded drivers
+*.zip
