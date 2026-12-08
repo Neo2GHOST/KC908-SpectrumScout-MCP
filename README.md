@@ -1,6 +1,10 @@
 # KC908 SpectrumScout MCP — AI control of Deepace / MEASALL KC908 real-time spectrum analyzers
 
-> 📷 *A photo of the instrument will be added here.*
+<p align="center">
+  <img src="docs/images/deepace-kc908u.jpg" alt="Deepace MEASALL KC908U spectrum analyzer (100 kHz – 4 GHz) receiving an FM broadcast station" width="480">
+</p>
+
+<p align="center"><sub>Deepace MEASALL KC908U spectrum analyzer (100 kHz – 4 GHz) receiving an FM broadcast station — the instrument this server was developed and tested on. Photo: Neo2GHOST.</sub></p>
 
 **KC908 SpectrumScout** is a [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that uses a
 **Deepace MEASALL KC908U** handheld receiver / real-time spectrum analyzer / signal source as a USB 3.0 IQ transceiver
